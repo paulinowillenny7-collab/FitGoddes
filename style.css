@@ -2021,3 +2021,71 @@ fg-cart-container {
 }
 
 
+
+
+
+
+
+
+@media screen and (max-width: 992px){
+
+    .container{
+        flex-direction: column;
+    }
+
+    .cards{
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    img{
+        max-width: 100%;
+        height: auto;
+    }
+
+}
+
+
+
+
+@media screen and (max-width: 600px){
+
+    body{
+        overflow-x: hidden;
+    }
+
+    nav ul{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .container{
+        width: 100%;
+        padding: 10px;
+    }
+
+    .cards{
+        grid-template-columns: 1fr;
+    }
+
+    h1{
+        font-size: 24px;
+    }
+
+    h2{
+        font-size: 20px;
+    }
+
+    p{
+        font-size: 14px;
+    }
+
+    button{
+        width: 100%;
+    }
+
+    img{
+        width: 100%;
+        height: auto;
+    }
+
+}
